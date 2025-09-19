@@ -228,7 +228,7 @@ function init() {
   createGameUI();
   
   if (gui) gui.destroy();
-  gui = new GUI();
+  gui = new lil.GUI(); 
   gui.add({debugMode: false}, 'debugMode').onChange(value => {
     debugMode = value;
   });
