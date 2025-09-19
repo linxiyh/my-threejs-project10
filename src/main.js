@@ -1,5 +1,5 @@
-import * as THREE from 'three';
-import GUI from 'lil-gui';
+//import * as THREE from 'three';
+//import GUI from 'lil-gui';
 
 // 游戏状态枚举
 const GameState = {
